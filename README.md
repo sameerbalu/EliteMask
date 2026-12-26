@@ -39,6 +39,5 @@ Pick a mask, choose **Apply**, then restart. Turn on **One by one** to choose ga
 ## Credits
 - **Lapy** ([@Lapy05575948](https://x.com/Lapy05575948)): creator of Icon Mask
 - **Anubis_Qz** ([@Anubis_Qz](https://x.com/Anubis_Qz)): masks
-- **Sameer**: Elite Mask mod
 
 All rights to the original app and masks stay with their creators. Artwork and characters belong to their owners.
